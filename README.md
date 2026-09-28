@@ -1,14 +1,17 @@
-👋 Hi, I’m **Luca** (aka **szzu00**)  
-Frontend Developer from **Bavaria 🇩🇪**  
-I build modern, responsive user interfaces with clean, maintainable code
+# 👋 Hi, I'm **Luca** (aka **szzu00**)
 
-## 🔧 My Tech Stack
+**Fullstack Developer** from **Bavaria 🇩🇪**
+
+I build modern, responsive user interfaces and backend systems with a focus on clean, maintainable and performant code.
+
+## 🔧 Tech Stack
 
 ### 💻 Languages
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white)
 
 ### 🧠 Frameworks & Libraries
 
@@ -25,12 +28,16 @@ I build modern, responsive user interfaces with clean, maintainable code
 
 ## 💼 About Me
 
-I have **3+ years of experience** as a Frontend Developer and have worked on **100+ projects**, including well-known web services in the **FiveM community** and contributions to projects like **WolffV**
+I have **3+ years of experience** in frontend and backend development and have worked on **100+ projects**, including numerous projects within the **FiveM community** and contributions to projects such as **WolffV**.
 
-I’ve led my own initiative **Codex**, a platform focused on programming, and I have trained other developers to become frontend engineers
+My main focus is **Fullstack Development**, combining modern frontend technologies with backend logic and systems.
 
-I care deeply about performance, accessibility, and intuitive UI/UX design
+I have experience working with **Lua**, especially in the **FiveM ecosystem**, as well as modern web technologies such as **React, Vue.js, JavaScript, SCSS and Tailwind CSS**.
+
+I previously led my own initiative **Codex**, a platform focused on programming, where I also helped train and support other developers in becoming frontend engineers.
+
+I care deeply about **performance, clean code, intuitive UI/UX and maintainable systems**.
 
 ## 📱 Contact
 
-**Discord:** szzu00
+**Discord:** `szzu00`
